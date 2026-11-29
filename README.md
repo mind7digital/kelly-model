@@ -1,5 +1,7 @@
 # Kelly Model
 
+![Kelly Model — rede de agentes coordenados](assets/cover.png)
+
 **Framework multiagente para Claude Code, extraído de uma operação real.**
 
 O Kelly Model é um padrão para montar um ecossistema de agentes de IA
