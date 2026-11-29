@@ -22,6 +22,8 @@ todas ao mesmo tempo.
 
 ---
 
+![Mockup ilustrativo de CRM/funil comercial, com dados fictícios](assets/mockup-crm.png)
+
 ## 2. O motor comercial
 
 **Nenhum lead fica esquecido numa planilha**
@@ -42,6 +44,8 @@ mais tempo seu pra trabalhar em quem realmente quer entrar.
 
 ---
 
+![Mockup ilustrativo de calendário editorial, com dados fictícios](assets/mockup-calendario.png)
+
 ## 3. A fábrica de conteúdo
 
 **Publicar todo dia com identidade única, sem quebrar a rotina**
@@ -61,6 +65,8 @@ máquina segue.
 
 ---
 
+![Mockup ilustrativo de painel de redes sociais, com dados fictícios](assets/mockup-redes.png)
+
 ## 4. Estar em todo lugar sem se multiplicar
 
 **O mesmo conteúdo, a hora certa, cada canal diferente**
@@ -78,6 +84,8 @@ não provou. Resultado: mensagem coerente, orçamento bem gasto, menos
 confusão no seu público.
 
 ---
+
+![Print real do Painel Operacional — 85,5% de autonomia](assets/cover.png)
 
 ## 5. Autonomia que se corrige
 
@@ -101,6 +109,8 @@ parte das coisas rodando sozinha, corrigindo quando escorrega, avisando
 só quando importa. O seu tempo fica pra decisões que só você pode tomar.
 
 ---
+
+![Mockup ilustrativo de catálogo de produtos, com dados fictícios](assets/mockup-catalogo.png)
 
 ## 6. Saber exatamente o que você vende
 
