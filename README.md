@@ -80,6 +80,12 @@ travas em ação numa narrativa fictícia.
    genéricos de propósito, pensados para você substituir os placeholders
    (nome da marca, catálogo de produtos, canais reais) pelos seus.
 
+## Vitrine de capacidades
+
+Quer ver o que dá pra construir com esse padrão, além do código em si?
+Veja [`CAPACIDADES.md`](CAPACIDADES.md) — CRM, publicação multi-canal,
+fábrica de conteúdo, autonomia que se corrige sozinha, e mais.
+
 ## Atribuições
 
 Várias skills deste pacote têm origem em material de terceiros (sob
