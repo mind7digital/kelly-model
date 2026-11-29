@@ -2,7 +2,10 @@
 
 > O que é **possível construir** com este padrão — descrito de forma
 > genérica, não um relato da nossa operação específica. Nenhum preço,
-> nome de produto ou métrica aqui é real; são exemplos ilustrativos.
+> nome de produto ou métrica de venda aqui é real; são exemplos
+> ilustrativos. Duas imagens (blocos 1 e 5) são prints reais da nossa
+> própria operação — real porque é prova, mas sem nenhum dado de cliente,
+> financeiro ou link explorável.
 
 ## 1. Veja o sistema pensando
 
@@ -19,6 +22,10 @@ por qual etapa, qual agente respondeu, que conteúdo foi enviado, o que
 ficou pendente sua decisão. Sem surpresa. Sem "será que foi ou não foi?".
 Cada ponto da rede é uma decisão sendo tomada agora, e você consegue ver
 todas ao mesmo tempo.
+
+![Print real — visualização espacial do time de agentes](assets/escritorio-vivo.png)
+
+![Print real — rede de agentes totalmente interconectada, com zoom](assets/rede-viva.png)
 
 ---
 
