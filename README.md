@@ -1,6 +1,6 @@
 # Kelly Model
 
-![Kelly Model — rede de agentes coordenados](assets/cover.png)
+![Painel Operacional real da Mind7 Digital — 85,5% de autonomia](assets/cover.png)
 
 **Framework multiagente para Claude Code, extraído de uma operação real.**
 
