@@ -32,6 +32,7 @@ kelly-model/
 │   ├── ui-qualidade/            (break-ui, copiada de terceiro)
 │   ├── conteudo-curto/          (adaptada de terceiro)
 │   ├── rito-projeto-grande/     (9 fases com portão explícito para projeto grande)
+│   ├── funil-organico/          (conteúdo diário → comunidade → evento ao vivo → produto)
 │   ├── producao-ebook/          (fluxo completo de e-book)
 │   └── revisao-textual/         (revisão gramatical obrigatória antes de publicar)
 ├── hooks/                       (3 hooks de sessão genericizados)
