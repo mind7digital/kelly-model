@@ -34,7 +34,10 @@ kelly-model/
 │   ├── rito-projeto-grande/     (9 fases com portão explícito para projeto grande)
 │   ├── funil-organico/          (conteúdo diário → comunidade → evento ao vivo → produto)
 │   ├── producao-ebook/          (fluxo completo de e-book)
-│   └── revisao-textual/         (revisão gramatical obrigatória antes de publicar)
+│   ├── revisao-textual/         (revisão gramatical obrigatória antes de publicar)
+│   └── automacao-redes/         (5 skills: fila de publicação, replicação de blog,
+│                                  aviso em grupo de WhatsApp, rede sem API via
+│                                  navegador, esteira com rodízio de conteúdo)
 ├── hooks/                       (3 hooks de sessão genericizados)
 ├── commands/                    (comando de exemplo /gera-rito)
 ├── docs/

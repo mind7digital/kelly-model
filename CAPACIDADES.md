@@ -90,6 +90,9 @@ painel de saúde. Pago não gasta tentando vender o que o orgânico ainda
 não provou. Resultado: mensagem coerente, orçamento bem gasto, menos
 confusão no seu público.
 
+*(Os padrões dessa esteira de publicação multi-canal estão documentados
+em `skills/automacao-redes/`.)*
+
 ---
 
 ![Print real do Painel Operacional — 85,5% de autonomia](assets/cover.png)

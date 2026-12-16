@@ -31,6 +31,7 @@ cp -r skills/conteudo-curto seu-projeto/.claude/skills/principios-conteudo-curto
 cp -r skills/rito-projeto-grande seu-projeto/.claude/skills/
 cp -r skills/producao-ebook seu-projeto/.claude/skills/
 cp -r skills/revisao-textual seu-projeto/.claude/skills/
+cp -r skills/automacao-redes/* seu-projeto/.claude/skills/
 ```
 
 Não copie tudo às cegas — leia o `SKILL.md` de cada uma antes e decida
