@@ -35,9 +35,13 @@ kelly-model/
 │   ├── funil-organico/          (conteúdo diário → comunidade → evento ao vivo → produto)
 │   ├── producao-ebook/          (fluxo completo de e-book)
 │   ├── revisao-textual/         (revisão gramatical obrigatória antes de publicar)
-│   └── automacao-redes/         (5 skills: fila de publicação, replicação de blog,
-│                                  aviso em grupo de WhatsApp, rede sem API via
-│                                  navegador, esteira com rodízio de conteúdo)
+│   ├── automacao-redes/         (6 skills: fila de publicação, replicação de blog,
+│   │                              aviso em grupo de WhatsApp, calendário de
+│   │                              aquecimento de comunidade, rede sem API via
+│   │                              navegador, esteira com rodízio de conteúdo)
+│   └── producao-video-imagem/   (2 skills: corte de vídeo longo em clipes com
+│                                  capa, geração de peça visual via pedido
+│                                  estruturado)
 ├── hooks/                       (3 hooks de sessão genericizados)
 ├── commands/                    (comando de exemplo /gera-rito)
 ├── docs/

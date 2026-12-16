@@ -70,6 +70,9 @@ e-mail, tudo na hora. O conteúdo nasce, passa pela aprovação, e sai com a
 mesma cara em todo lugar. Você aprova uma vez e segue trabalhando. A
 máquina segue.
 
+*(Os padrões de geração de peça visual e corte de vídeo longo estão
+documentados em `skills/producao-video-imagem/`.)*
+
 ---
 
 ![Mockup ilustrativo de painel de redes sociais, com dados fictícios](assets/mockup-redes.png)
