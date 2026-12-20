@@ -33,6 +33,7 @@ cp -r skills/producao-ebook seu-projeto/.claude/skills/
 cp -r skills/revisao-textual seu-projeto/.claude/skills/
 cp -r skills/automacao-redes/* seu-projeto/.claude/skills/
 cp -r skills/producao-video-imagem/* seu-projeto/.claude/skills/
+cp -r skills/paginas-e-sites/* seu-projeto/.claude/skills/
 ```
 
 Não copie tudo às cegas — leia o `SKILL.md` de cada uma antes e decida

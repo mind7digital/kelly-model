@@ -39,9 +39,13 @@ kelly-model/
 │   │                              aviso em grupo de WhatsApp, calendário de
 │   │                              aquecimento de comunidade, rede sem API via
 │   │                              navegador, esteira com rodízio de conteúdo)
-│   └── producao-video-imagem/   (2 skills: corte de vídeo longo em clipes com
-│                                  capa, geração de peça visual via pedido
-│                                  estruturado)
+│   ├── producao-video-imagem/   (2 skills: corte de vídeo longo em clipes com
+│   │                              capa, geração de peça visual via pedido
+│   │                              estruturado)
+│   └── paginas-e-sites/         (6 skills: página viva, SEO de página/blog,
+│                                  GEO para resposta de IA, blog preparado
+│                                  para AdSense, domínio/hospedagem/e-mail,
+│                                  revisão e publicação)
 ├── hooks/                       (3 hooks de sessão genericizados)
 ├── commands/                    (comando de exemplo /gera-rito)
 ├── docs/
