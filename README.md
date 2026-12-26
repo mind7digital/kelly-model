@@ -42,10 +42,15 @@ kelly-model/
 │   ├── producao-video-imagem/   (2 skills: corte de vídeo longo em clipes com
 │   │                              capa, geração de peça visual via pedido
 │   │                              estruturado)
-│   └── paginas-e-sites/         (6 skills: página viva, SEO de página/blog,
-│                                  GEO para resposta de IA, blog preparado
-│                                  para AdSense, domínio/hospedagem/e-mail,
-│                                  revisão e publicação)
+│   ├── paginas-e-sites/         (6 skills: página viva, SEO de página/blog,
+│   │                              GEO para resposta de IA, blog preparado
+│   │                              para AdSense, domínio/hospedagem/e-mail,
+│   │                              revisão e publicação)
+│   └── prospeccao-clientes/     (3 skills: pesquisa de leads e descoberta de
+│                                  dor por pergunta fechada, sequência de
+│                                  mensagens com freio de segurança + proposta
+│                                  personalizada, vídeo de apresentação
+│                                  renderizado por código com HyperFrames)
 ├── hooks/                       (3 hooks de sessão genericizados)
 ├── commands/                    (comando de exemplo /gera-rito)
 ├── docs/
